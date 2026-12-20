@@ -1,0 +1,11 @@
+{
+  "versionName": "2.0",
+  "versionCode": 10,
+  "title": "Wiggle Wallpaper v2.0",
+  "notes": [
+    "New Saved Wallpapers: save the current photo + wiggle area, then scroll the list and tap to apply any of them",
+    "Previews are cropped around the wiggle area with its outline drawn on them; long-press a preview to delete it",
+    "Applying restores the photo and shape and refreshes the Monet colours; opens the wallpaper picker only if Wiggle isn't active yet",
+    "Includes v1.9 Monet Glass Fusion UI"
+  ]
+}
