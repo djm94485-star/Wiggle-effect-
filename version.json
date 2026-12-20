@@ -1,0 +1,11 @@
+{
+  "versionName": "1.8",
+  "versionCode": 8,
+  "title": "Wiggle Wallpaper v1.8",
+  "notes": [
+    "App UI now follows your Monet / Material You colours (light and dark mode)",
+    "Richer liquid glass: inner edge glow, diagonal sheen, softer rim light",
+    "Springy button, dock and menu animations with a light haptic tick; staggered entrance",
+    "Includes v1.7: wallpaper Monet colours + fixed menu width + automatic releases"
+  ]
+}
