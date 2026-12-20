@@ -1,0 +1,9 @@
+{
+  "versionName": "1.7",
+  "versionCode": 7,
+  "title": "Wiggle Wallpaper v1.7",
+  "notes": [
+    "Fixed: Monet / dynamic theme now follows the photo of the Wiggle wallpaper (same as a normal system wallpaper)",
+    "Automatic GitHub Release: edit version.json and push, the APK is published for you"
+  ]
+}
