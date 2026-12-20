@@ -1,0 +1,12 @@
+{
+  "versionName": "2.1",
+  "versionCode": 11,
+  "title": "Wiggle Wallpaper v2.1",
+  "notes": [
+    "New About section at the bottom: current version, author and clickable GitHub links",
+    "In-app updater: tap the version row to check, tap again to download and install over the existing version",
+    "Update available pop-up when the app launches",
+    "Monet colour accuracy: the system theme is now built from the exact part of the photo you see on screen, in true sRGB",
+    "APKs are now signed with a fixed key, so future updates install over the old version"
+  ]
+}
